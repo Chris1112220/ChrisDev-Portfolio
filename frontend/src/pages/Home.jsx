@@ -38,9 +38,9 @@ export default function Home() {
           Automator by Passion
         </p>
         <p className="text-lg text-gray-300 mt-6 max-w-2xl leading-relaxed">
-          I'm an accountant who builds the tools. I've put <span className="text-white font-semibold">6 UiPath bots</span> into
+          I'm an accountant who builds the tools. I've put <span className="text-white font-semibold">15 UiPath bots</span> into
           service, running unattended so a whole finance department can use them. Together they save
-          about 730 hours a year, an estimated $30,000 a year. The biggest, an ACH document-intake bot, saves about 325 hours a year (about $13,300). Now I help small businesses that are drowning in data entry get that time back.
+          about 2,580 hours and about $100,000 a year. The biggest, an ACH document-intake bot, saves about 1,625 hours a year (about $66,600). Now I help small businesses that are drowning in data entry get that time back.
         </p>
         <div className="flex flex-wrap gap-4 mt-8">
           <Link
