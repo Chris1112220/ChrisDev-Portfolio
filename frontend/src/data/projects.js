@@ -6,7 +6,7 @@
 //   category  – "automation" | "ai" | "web"   (used for the filter buttons)
 //   context   – "Personal" or a short setting, e.g. "A large university"
 //   summary   – one or two sentences: what it does and who it helps
-//   impact    – optional, the result in numbers (e.g. "4,300+ hours (~$156K)/year saved")
+//   impact    – optional, the result in numbers (e.g. "about 325 hours (about $13,300)/year saved")
 //   stack     – list of tools
 //   repo      – GitHub link, or "" if the code is private
 //   live      – live demo link, or ""
@@ -85,7 +85,7 @@ const projects = [
     context: "A large university",
     summary:
       "Splits combined ACH payment PDFs into individual documents, names them and files them automatically, running unattended in UiPath Orchestrator.",
-    impact: "4,300+ hours (~$156K)/year saved",
+    impact: "about 325 hours (about $13,300)/year saved",
     stack: ["UiPath", "Orchestrator", "PDF"],
     repo: "https://github.com/Chris1112220/uipath-ach-pdf-splitter",
     live: "",

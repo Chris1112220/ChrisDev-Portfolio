@@ -16,7 +16,7 @@ export default function About() {
             I'm an accountant who builds the tools. These days I split my time about 50/50 between accounting and automation at a large university.
           </p>
           <p>
-            I've built 10+ UiPath bots that save 5,000+ hours (~$200K) a year. The biggest is an ACH document-intake bot that saves 4,300+ hours (~$156K) a year across 20 staff accountants. I also helped the team close year-end while we were down one person.
+            I've built 6 UiPath bots that save about 730 hours a year, an estimated $30,000 a year. The biggest is an ACH document-intake bot that saves about 325 hours a year (about $13,300). I also helped the team close year-end while we were down one person.
           </p>
           <p>
             I came up through accounting. I earned a BBA in Finance from Temple University (2007 to 2012), then a graduate certificate in Computer Science (Foundations) from 2023 to January 2024. I started building bots on top of a full accounting workload, and now that's half the job.
