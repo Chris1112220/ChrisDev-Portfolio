@@ -6,7 +6,7 @@
 //   category  – "automation" | "ai" | "web"   (used for the filter buttons)
 //   context   – "Personal" or a short setting, e.g. "A large university"
 //   summary   – one or two sentences: what it does and who it helps
-//   impact    – optional, the result in numbers (e.g. "about 1,625 hours (about $66,600)/year saved")
+//   impact    – optional, the result in numbers (e.g. "about $50K/year saved")
 //   stack     – list of tools
 //   repo      – GitHub link, or "" if the code is private
 //   live      – live demo link, or ""
@@ -61,7 +61,7 @@ const projects = [
     context: "A large university",
     summary:
       "Splits combined ACH payment PDFs into individual documents, names them and files them automatically, running unattended in UiPath Orchestrator.",
-    impact: "about 1,625 hours (about $66,600)/year saved",
+    impact: "about $50K/year saved",
     stack: ["UiPath", "Orchestrator", "PDF"],
     repo: "https://github.com/Chris1112220/uipath-ach-pdf-splitter",
     live: "",
@@ -72,8 +72,8 @@ const projects = [
     category: "automation",
     context: "A large university",
     summary:
-      "Automates journal entry uploads for finance staff across the university, so 50 users stop keying entries by hand.",
-    impact: "240 hours (about $9,800)/year saved",
+      "Automates journal entry uploads for finance staff across the university, so they stop keying entries by hand.",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -85,7 +85,7 @@ const projects = [
     context: "A large university",
     summary:
       "Reconciles payroll checks so the team can close payroll without matching each item by hand.",
-    impact: "120 hours (about $4,900)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA", "Excel"],
     repo: "",
     live: "",
@@ -97,7 +97,7 @@ const projects = [
     context: "A large university",
     summary:
       "Prepares and posts reclass journal entries in the ERP, so recurring adjustments are not keyed by hand.",
-    impact: "104 hours (about $4,300)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -109,7 +109,7 @@ const projects = [
     context: "A large university",
     summary:
       "Processes gift batches and validates them before they are posted.",
-    impact: "104 hours (about $4,300)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -121,7 +121,7 @@ const projects = [
     context: "A large university",
     summary:
       "Signs in to the reconciliation system and refreshes account data so month-end workbooks stay current.",
-    impact: "65 hours (about $2,700)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA", "Excel"],
     repo: "",
     live: "",
@@ -133,7 +133,7 @@ const projects = [
     context: "A large university",
     summary:
       "Downloads bank statements on a schedule and files them for the team.",
-    impact: "65 hours (about $2,700)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -145,7 +145,7 @@ const projects = [
     context: "A large university",
     summary:
       "Sets up standard journal entries so staff can post recurring work without repeating the setup steps.",
-    impact: "52 hours (about $2,100)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -157,7 +157,7 @@ const projects = [
     context: "A large university",
     summary:
       "Uploads supporting documents into the document management system and files them with the related entries.",
-    impact: "52 hours (about $2,100)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -169,7 +169,7 @@ const projects = [
     context: "A large university",
     summary:
       "Posts service department charges so the monthly billing entries are not entered by hand.",
-    impact: "48 hours (about $2,000)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -181,7 +181,7 @@ const projects = [
     context: "A large university",
     summary:
       "Emails approvers about outstanding journal entries so items are cleared before month-end close.",
-    impact: "36 hours (about $1,500)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -193,7 +193,7 @@ const projects = [
     context: "A large university",
     summary:
       "Retrieves, validates, and files monthly credit card statements for reconciliation.",
-    impact: "36 hours (about $1,500)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -205,7 +205,7 @@ const projects = [
     context: "A large university",
     summary:
       "Prepares union dues check requests so the recurring payment package is ready to review.",
-    impact: "24 hours (about $1,000)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -217,7 +217,7 @@ const projects = [
     context: "A large university",
     summary:
       "Posts bank client fees to the general ledger.",
-    impact: "3 hours (about $120)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
@@ -229,7 +229,7 @@ const projects = [
     context: "A large university",
     summary:
       "Books investment and interest activity so the recurring entries are posted consistently.",
-    impact: "3 hours (about $120)/year saved",
+    impact: "",
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
