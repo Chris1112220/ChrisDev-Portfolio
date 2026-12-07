@@ -25,7 +25,7 @@ export default function About() {
             I'm an automation developer. I build finance automations and put them into production at a large university. My 10+ UiPath bots handle 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year.
           </p>
           <p>
-            I came up through accounting, with a BBA in Finance from Temple and a graduate certificate in Computer Science. I started building bots on top of my accounting work, and now it's my whole job. On my own time I build AI projects like an email triage agent and a Muay Thai training app.
+            I came up through accounting, with a BBA in Finance from Temple and a graduate certificate in Computer Science. I started building bots on top of my accounting work, and now it's my whole job. On my own time I build AI projects that make my own life better, like an email triage agent for my inbox and a Muay Thai training app.
           </p>
           <p>
             Outside of work, my partner and I are busy taking care of our baby. When I get a free hour, you'll probably find me at Muay Thai.
