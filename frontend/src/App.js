@@ -5,6 +5,7 @@ import Projects from "./pages/Projects";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
 import AchCaseStudy from "./pages/AchCaseStudy";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -16,7 +17,7 @@ function App() {
           <Route path="/projects/ach-pdf-splitter" element={<AchCaseStudy />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="*" element={<Home />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </Router>

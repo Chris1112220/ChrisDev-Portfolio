@@ -1,6 +1,7 @@
 import React from "react";
 import TechStack from "../components/TechStack";
 import { usePageTitle } from "../hooks";
+import Headshot from "../components/Headshot";
 
 export default function About() {
   usePageTitle("About | Chris Roberts");
@@ -8,6 +9,9 @@ export default function About() {
     <div className="py-2">
       <div className="max-w-3xl mx-auto space-y-10">
         <header className="space-y-3 sm:text-center">
+          <div className="sm:flex sm:justify-center mb-5">
+            <Headshot size={112} />
+          </div>
           <p className="section-kicker">About</p>
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1]">
             Hey I'm Chris
@@ -32,6 +36,17 @@ export default function About() {
           <p>
             I direct AI agents and review their output. AI agents wrote much of the code on those projects.
           </p>
+        </div>
+
+        <div>
+          <p className="section-kicker">Credentials</p>
+          <h2 className="section-title mb-4">Learning and credentials</h2>
+          <ul className="list-none p-0 m-0 space-y-2 text-muted">
+            <li className="flex gap-3">
+              <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
+              <span>Microsoft Applied Skills: Power Automate (October 2026)</span>
+            </li>
+          </ul>
         </div>
 
         <div>

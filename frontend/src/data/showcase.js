@@ -3,26 +3,27 @@
 
 const showcase = [
   {
-    title: "Chok Dee Muay Thai",
-    context: "Personal",
+    title: "ACH PDF Splitter Bot",
+    context: "A large university",
     visual: {
       type: "image",
-      src: "/images/chok-dee-muay-thai.png",
-      width: 1280,
-      height: 720,
-      alt: "Chok Dee Muay Thai session builder with Training, Fights and History categories, a time budget in minutes, and a Build session button.",
+      src: "/images/ach-split-mock.svg",
+      width: 960,
+      height: 420,
+      alt: "Mock diagram: a combined daily ACH file with Vendor A, Vendor B and Vendor C becomes three single-transaction PDFs. Fictional data.",
     },
     bullets: [
-      "Builds a timed Muay Thai watch session from a shared YouTube video pool, so page views do not spend API quota.",
-      "A daily cron refreshes the pools. Each run uses 9 of the 100 daily YouTube search.list calls (3 phrases each for Training, Fights, and History). Results are cached in Upstash Redis under one key.",
-      "About 50 eligible videos per category: embeddable, not age-restricted, not live, and at least 10,000 views, ranked by views. If a category fails, yesterday's pool stays.",
-      "66 Vitest tests, run in GitHub Actions on every push and pull request.",
+      "A UiPath bot picks up combined bank ACH PDFs from a shared folder and splits each into one PDF per transaction.",
+      "Each file is named by index, company and dollar amount, then filed in a dated folder under the right fiscal year and period.",
+      "It runs in production through UiPath Orchestrator on a weekday-morning schedule. Reports are recognized by content, so the same report is never processed twice.",
+      "About $50K a year saved (my estimate of the staff time the bot replaced).",
     ],
     buildNote:
-      "I wrote the spec and tickets, built the session picker test-first, and reviewed the diffs. AI agents wrote much of the application code.",
-    stack: ["TypeScript", "Next.js", "React", "Upstash Redis", "Vercel", "YouTube Data API", "Vitest"],
-    repo: "https://github.com/Chris1112220/muay-thai-sessions",
-    live: "https://luckymuaythai.vercel.app",
+      "Before the bot, two to three accountants split and filed these by hand each day. The example image uses made-up data.",
+    stack: ["UiPath", "Orchestrator", "PDF"],
+    repo: "https://github.com/Chris1112220/uipath-ach-pdf-splitter",
+    live: "",
+    caseStudy: "/projects/ach-pdf-splitter",
   },
   {
     title: "Email Triage Agent",
@@ -44,6 +45,29 @@ const showcase = [
     repo: "https://github.com/Chris1112220/email-triage-agent",
     live: "",
     liveNote: "The API is deployed on Google Cloud Run. A daily scheduled run processes my own inbox. No public live demo.",
+  },
+  {
+    title: "Chok Dee Muay Thai",
+    context: "Personal",
+    visual: {
+      type: "image",
+      src: "/images/chok-dee-muay-thai.png",
+      width: 1280,
+      height: 720,
+      alt: "Chok Dee Muay Thai session builder with Training, Fights and History categories, a time budget in minutes, and a Build session button.",
+    },
+    bullets: [
+      "Builds a timed Muay Thai watch session from a shared YouTube video pool, so page views do not spend API quota.",
+      "A daily cron refreshes the pools. Each run uses 9 of the 100 daily YouTube search.list calls (3 phrases each for Training, Fights, and History). Results are cached in Upstash Redis under one key.",
+      "About 50 eligible videos per category: embeddable, not age-restricted, not live, and at least 10,000 views, ranked by views. If a category fails, yesterday's pool stays.",
+      "66 Vitest tests, run in GitHub Actions on every push and pull request.",
+    ],
+    buildNote:
+      "I wrote the spec and tickets, built the session picker test-first, and reviewed the diffs. AI agents wrote much of the application code.",
+    stack: ["TypeScript", "Next.js", "React", "Upstash Redis", "Vercel", "YouTube Data API", "Vitest"],
+    repo: "https://github.com/Chris1112220/muay-thai-sessions",
+    live: "https://luckymuaythai.vercel.app",
+    wide: true,
   },
 ];
 

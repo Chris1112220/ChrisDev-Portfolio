@@ -37,6 +37,23 @@ const projects = [
     showcase: true,
   },
   {
+    title: "Invoice Posting Bot (REFramework)",
+    category: "automation",
+    context: "Personal",
+    visual: {
+      type: "pipeline",
+      steps: ["Invoice register", "Dispatcher", "Orchestrator queue", "Performer", "3-way match", "Journal entry"],
+      alt: "Diagram of the Invoice Posting flow: invoice register, Dispatcher, Orchestrator queue, Performer, 3-way match, then journal entry.",
+    },
+    summary:
+      "A UiPath REFramework showcase modeled on real invoice posting work, built with made-up data. A Dispatcher loads an invoice register into an Orchestrator queue, and a Performer works the queue. It checks each invoice against the vendor master and open purchase orders (a 3-way match), builds a balanced journal entry, and posts it to a simulated ERP. Every vendor, PO and amount is fictional.",
+    impact: "9 Studio test cases, including one data-driven test with 13 cases",
+    stack: ["UiPath", "REFramework", "Orchestrator queues"],
+    repo: "https://github.com/Chris1112220/uipath-reframework-invoice-posting",
+    live: "",
+    featured: true,
+  },
+  {
     title: "Chok Dee Muay Thai",
     visual: {
       type: "image",
@@ -76,6 +93,13 @@ const projects = [
   {
     title: "ACH PDF Splitter Bot",
     caseStudy: "/projects/ach-pdf-splitter",
+    visual: {
+      type: "image",
+      src: "/images/ach-split-mock.svg",
+      width: 960,
+      height: 420,
+      alt: "Mock diagram: a combined daily ACH file with Vendor A, Vendor B and Vendor C becomes three single-transaction PDFs. Fictional data.",
+    },
     category: "automation",
     context: "A large university",
     summary:
@@ -85,6 +109,7 @@ const projects = [
     repo: "https://github.com/Chris1112220/uipath-ach-pdf-splitter",
     live: "",
     featured: true,
+    showcase: true,
   },
   {
     title: "Journal Entry Upload Bot",

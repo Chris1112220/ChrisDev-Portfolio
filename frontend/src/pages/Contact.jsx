@@ -1,5 +1,6 @@
 import React from "react";
 import { usePageTitle } from "../hooks";
+import ProfileButtons from "../components/ProfileButtons";
 
 const contacts = [
   {
@@ -47,6 +48,10 @@ export default function Contact() {
               </a>
             </div>
           ))}
+        </div>
+
+        <div className="flex flex-wrap gap-4 sm:justify-center">
+          <ProfileButtons variant="primary" />
         </div>
       </div>
     </div>

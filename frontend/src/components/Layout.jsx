@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
+import links_ from "../data/links";
 
 const links = [
   { to: "/projects", label: "Projects" },
@@ -23,10 +24,10 @@ export default function Layout() {
       </a>
       <nav aria-label="Main" className="sticky top-0 z-10 border-b border-line/80 bg-page/85 backdrop-blur-md">
         <div className="max-w-6xl mx-auto flex justify-between items-center px-4 sm:px-8 py-4">
-          <Link to="/" className="text-lg sm:text-xl font-bold tracking-tightish">
+          <Link to="/" className="text-base sm:text-xl font-bold tracking-tightish whitespace-nowrap shrink-0 mr-1 sm:mr-3">
             Chris Roberts
           </Link>
-          <div className="flex gap-5 sm:gap-8 text-sm sm:text-[15px] font-medium">
+          <div className="flex items-center gap-2 sm:gap-6 text-[13px] sm:text-[15px] font-medium">
             {links.map((l) => (
               <NavLink
                 key={l.to}
@@ -40,6 +41,25 @@ export default function Layout() {
                 {l.label}
               </NavLink>
             ))}
+            <a
+              href={links_.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-full border border-line px-2 sm:px-3 py-0.5 text-ink hover:border-accent hover:text-accent transition-colors"
+            >
+              LinkedIn
+            </a>
+            {links_.resume && (
+              <a
+                href={links_.resume}
+                target="_blank"
+                rel="noreferrer"
+                download
+                className="rounded-full bg-accent px-3 py-0.5 font-semibold text-page hover:bg-accent-hover transition-colors"
+              >
+                Resume
+              </a>
+            )}
           </div>
         </div>
       </nav>
@@ -53,7 +73,7 @@ export default function Layout() {
           © {new Date().getFullYear()} Chris Roberts
           <span className="mx-2 text-line">|</span>
           <a
-            href="https://github.com/Chris1112220"
+            href={links_.github}
             target="_blank"
             rel="noreferrer"
             className="hover:text-ink transition-colors"
@@ -62,7 +82,7 @@ export default function Layout() {
           </a>
           <span className="mx-2 text-line">|</span>
           <a
-            href="https://www.linkedin.com/in/christopher-roberts-philadelphia/"
+            href={links_.linkedin}
             target="_blank"
             rel="noreferrer"
             className="hover:text-ink transition-colors"
