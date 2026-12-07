@@ -22,19 +22,13 @@ export default function About() {
 
         <div className="space-y-5 text-[17px] text-muted leading-relaxed">
           <p>
-            I am an automation developer. I design, build, and put finance automations into production at a large university.
+            I'm an automation developer. I build finance automations and put them into production at a large university. My 10+ UiPath bots handle 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year.
           </p>
           <p>
-            I have built 10+ UiPath bots that process 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I also helped the team close year-end while we were down one person.
+            I came up through accounting, with a BBA in Finance from Temple and a graduate certificate in Computer Science. I started building bots on top of my accounting work, and now it's my whole job. On my own time I build AI projects like an email triage agent and a Muay Thai training app.
           </p>
           <p>
-            I came up through accounting. I earned a BBA in Finance from Temple University (2007 to 2012), then a graduate certificate in Computer Science (Foundations) from 2023 to January 2024. I started building bots on top of a full accounting workload, and that work is now what I do.
-          </p>
-          <p>
-            On my own time I build AI and web projects. Email Triage is a LangGraph and Gemini agent that reads Gmail, classifies mail, and drafts a reply when one is needed. It never sends email. Chok Dee Muay Thai is a Next.js app that builds a timed watch session from a shared YouTube pool.
-          </p>
-          <p>
-            I direct AI agents and review their output. AI agents wrote much of the code on those projects.
+            Outside of work, my partner and I are busy taking care of our baby. When I get a free hour, you'll probably find me at Muay Thai.
           </p>
         </div>
 
