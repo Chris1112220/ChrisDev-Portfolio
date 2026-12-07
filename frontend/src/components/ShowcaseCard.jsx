@@ -1,7 +1,7 @@
 import React from "react";
 import ProjectVisual from "./ProjectVisual";
 
-export default function ShowcaseCard({ title, context, bullets = [], buildNote, stack = [], repo, live, visual }) {
+export default function ShowcaseCard({ title, context, bullets = [], buildNote, stack = [], repo, live, liveNote, visual }) {
   return (
     <article className="flex flex-col h-full bg-surface border border-line rounded-2xl p-6 sm:p-7 shadow-card hover:border-accent/40 hover:shadow-lift transition-all duration-200">
       <ProjectVisual visual={visual} />
@@ -41,7 +41,7 @@ export default function ShowcaseCard({ title, context, bullets = [], buildNote, 
           </a>
         )}
         {!live && (
-          <p className="self-center text-sm text-muted">No public live demo yet.</p>
+          <p className="self-center text-sm text-muted">{liveNote || "No public live demo yet."}</p>
         )}
       </div>
     </article>

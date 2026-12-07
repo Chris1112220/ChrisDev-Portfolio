@@ -11,7 +11,7 @@ export default function About() {
           <p className="section-kicker">About</p>
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1]">
             Hey I'm Chris
-            <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">Automation Developer</span>
+            <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">RPA & AI Automation Developer</span>
           </h1>
           <p className="text-base sm:text-lg text-muted font-medium">Automator by Job, AI by Passion</p>
         </header>

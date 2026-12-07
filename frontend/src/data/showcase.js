@@ -34,7 +34,7 @@ const showcase = [
     },
     bullets: [
       "A LangGraph and Gemini agent that reads Gmail, classifies each email into 10 business-inbox categories, can add triage labels, and drafts a reply when one is needed. It never sends email.",
-      "An approval gate always stays off. Gmail writes are label-only, no-reply senders are skipped, and an unknown model answer falls back to \"other.\"",
+      "A human approval gate is always on, so nothing is sent without a person. Gmail writes are label-only, no-reply senders are skipped, and an unknown model answer falls back to \"other.\"",
       "A model fallback chain tries three Gemini models, then keyword rules if they fail. LangSmith traces the classify step only (classify and classify_batch).",
       "After category definitions were tightened, a 10-email eval went from 6/10 to 10/10. A later 15-email set scored 14/15 (93%). 19 pytest tests run in GitHub Actions on every push.",
     ],
@@ -43,6 +43,7 @@ const showcase = [
     stack: ["LangGraph", "Google Gemini", "Gmail API", "LangSmith", "FastAPI", "pytest", "GitHub Actions"],
     repo: "https://github.com/Chris1112220/email-triage-agent",
     live: "",
+    liveNote: "The API is deployed on Google Cloud Run. A daily scheduled run processes my own inbox. No public live demo.",
   },
 ];
 

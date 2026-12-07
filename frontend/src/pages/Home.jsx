@@ -26,7 +26,7 @@ const services = [
 ];
 
 export default function Home() {
-  usePageTitle("Chris Roberts | Automation Developer");
+  usePageTitle("Chris Roberts | RPA & AI Automation Developer");
   const featured = projects.filter((p) => p.featured && !p.showcase && !p.compact);
   const moreBots = projects.filter((p) => p.compact);
 
@@ -44,7 +44,7 @@ export default function Home() {
         >
           Hey I'm Chris
           <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">
-            Automation Developer
+            RPA & AI Automation Developer
           </span>
         </h1>
         <p className="text-base sm:text-lg text-muted mt-3 font-medium">
