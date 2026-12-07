@@ -41,25 +41,6 @@ export default function Layout() {
                 {l.label}
               </NavLink>
             ))}
-            <a
-              href={links_.linkedin}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-full border border-line px-2 sm:px-3 py-0.5 text-ink hover:border-accent hover:text-accent transition-colors"
-            >
-              LinkedIn
-            </a>
-            {links_.resume && (
-              <a
-                href={links_.resume}
-                target="_blank"
-                rel="noreferrer"
-                download
-                className="rounded-full bg-accent px-3 py-0.5 font-semibold text-page hover:bg-accent-hover transition-colors"
-              >
-                Resume
-              </a>
-            )}
           </div>
         </div>
       </nav>

@@ -4,7 +4,6 @@ import ProjectCard from "../components/ProjectCard";
 import ShowcaseCard from "../components/ShowcaseCard";
 import TechStack from "../components/TechStack";
 import StatTiles from "../components/StatTiles";
-import ProfileButtons from "../components/ProfileButtons";
 import MoreBots from "../components/MoreBots";
 import Reveal from "../components/Reveal";
 import { usePageTitle } from "../hooks";
@@ -62,7 +61,6 @@ export default function Home() {
           <Link to="/contact" className="btn-secondary">
             Get in touch
           </Link>
-          <ProfileButtons />
         </div>
         <StatTiles />
       </section>
