@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="t d">
+  <title id="t">Mock folder of filed single-transaction PDFs</title>
+  <desc id="d">Fictional folder listing with example file names 001_VendorA_$X,XXX.XX.pdf, 002_VendorB_$Y,YYY.YY.pdf and 003_VendorC_$Z,ZZZ.ZZ.pdf. Not real data.</desc>
+  <rect width="960" height="320" fill="#0a0e14"/>
+  <rect x="40" y="28" width="880" height="264" rx="18" fill="#121822" stroke="#243041"/>
+  <rect x="40" y="28" width="880" height="56" rx="18" fill="#18202b"/>
+  <rect x="40" y="66" width="880" height="18" fill="#18202b"/>
+  <circle cx="68" cy="56" r="6" fill="#3a4555"/>
+  <circle cx="88" cy="56" r="6" fill="#3a4555"/>
+  <circle cx="108" cy="56" r="6" fill="#3a4555"/>
+  <text x="140" y="62" fill="#9aa8b8" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="14" font-weight="600">Filed PDFs (mock data)</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
+    <rect x="64" y="108" width="832" height="48" rx="8" fill="#0a0e14"/>
+    <text x="84" y="138" fill="#2dd4bf">001_VendorA_$X,XXX.XX.pdf</text>
+    <rect x="64" y="166" width="832" height="48" rx="8" fill="#0a0e14"/>
+    <text x="84" y="196" fill="#2dd4bf">002_VendorB_$Y,YYY.YY.pdf</text>
+    <rect x="64" y="224" width="832" height="48" rx="8" fill="#0a0e14"/>
+    <text x="84" y="254" fill="#2dd4bf">003_VendorC_$Z,ZZZ.ZZ.pdf</text>
+  </g>
+</svg>
