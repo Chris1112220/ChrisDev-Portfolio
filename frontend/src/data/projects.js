@@ -10,6 +10,9 @@
 //   repo      - GitHub link, or "" if the code is private
 //   live      - live demo link, or ""
 //   featured  - true to also show it on the home page
+//   visual    - optional image or pipeline diagram shown on the card
+//   compact   - true to list the project in the "More production bots" section instead of a card (needs oneLine)
+//   caseStudy - optional route to a case study page
 //   showcase  - true to use the richer Showcase section on the home page instead of the featured grid
 //
 // Projects show in the order they appear here.
@@ -17,6 +20,11 @@
 const projects = [
   {
     title: "Email Triage Agent",
+    visual: {
+      type: "pipeline",
+      steps: ["Gmail", "Classify with Gemini", "Pick label", "Draft reply", "Human approval"],
+      alt: "Diagram of the Email Triage flow: Gmail, classify with Gemini, pick a label, draft a reply, then human approval.",
+    },
     category: "ai",
     context: "Personal",
     summary:
@@ -30,6 +38,13 @@ const projects = [
   },
   {
     title: "Chok Dee Muay Thai",
+    visual: {
+      type: "image",
+      src: "/images/chok-dee-muay-thai.png",
+      width: 1280,
+      height: 720,
+      alt: "Chok Dee Muay Thai session builder with Training, Fights and History categories, a time budget in minutes, and a Build session button.",
+    },
     category: "web",
     context: "Personal",
     summary:
@@ -43,6 +58,11 @@ const projects = [
   },
   {
     title: "AI Invoice Extraction",
+    visual: {
+      type: "pipeline",
+      steps: ["Drive inbox", "Gemini reads PDF", "Code validates", "Sheet log", "Rename and file", "Email if flagged"],
+      alt: "Diagram of the invoice flow: Drive inbox, Gemini reads the PDF, code validates the math, a Google Sheet log, rename and file, and an email only if flagged.",
+    },
     category: "ai",
     context: "Personal",
     summary:
@@ -55,6 +75,7 @@ const projects = [
   },
   {
     title: "ACH PDF Splitter Bot",
+    caseStudy: "/projects/ach-pdf-splitter",
     category: "automation",
     context: "A large university",
     summary:
@@ -67,6 +88,8 @@ const projects = [
   },
   {
     title: "Journal Entry Upload Bot",
+    compact: true,
+    oneLine: "Uploads journal entries for finance staff so they stop keying them by hand.",
     category: "automation",
     context: "A large university",
     summary:
@@ -79,6 +102,8 @@ const projects = [
   },
   {
     title: "Payroll Check Reconciliation Bot",
+    compact: true,
+    oneLine: "Reconciles payroll checks so the team can close payroll without matching items by hand.",
     category: "automation",
     context: "A large university",
     summary:
@@ -91,6 +116,8 @@ const projects = [
   },
   {
     title: "Gift Processing Bot",
+    compact: true,
+    oneLine: "Processes and validates gift batches before they are posted.",
     category: "automation",
     context: "A large university",
     summary:
@@ -103,6 +130,8 @@ const projects = [
   },
   {
     title: "Bank Statement Download Bot",
+    compact: true,
+    oneLine: "Downloads bank statements on a schedule and files them for the team.",
     category: "automation",
     context: "A large university",
     summary:
@@ -115,6 +144,8 @@ const projects = [
   },
   {
     title: "Email Outreach Bot",
+    compact: true,
+    oneLine: "Emails approvers about outstanding journal entries before month-end close.",
     category: "automation",
     context: "A large university",
     summary:

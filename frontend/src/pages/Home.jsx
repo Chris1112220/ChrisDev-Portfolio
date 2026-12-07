@@ -3,6 +3,10 @@ import { Link } from "react-router-dom";
 import ProjectCard from "../components/ProjectCard";
 import ShowcaseCard from "../components/ShowcaseCard";
 import TechStack from "../components/TechStack";
+import StatTiles from "../components/StatTiles";
+import MoreBots from "../components/MoreBots";
+import Reveal from "../components/Reveal";
+import { usePageTitle } from "../hooks";
 import projects from "../data/projects";
 import showcase from "../data/showcase";
 
@@ -22,26 +26,33 @@ const services = [
 ];
 
 export default function Home() {
-  const featured = projects.filter((p) => p.featured && !p.showcase);
+  usePageTitle("Chris Roberts | Automation Developer");
+  const featured = projects.filter((p) => p.featured && !p.showcase && !p.compact);
+  const moreBots = projects.filter((p) => p.compact);
 
   return (
     <div className="max-w-6xl mx-auto space-y-24">
-      <section className="pt-2 sm:pt-6">
-        <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1] max-w-3xl">
+      <section aria-labelledby="hero-title" className="relative pt-2 sm:pt-6">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -top-24 hidden h-[28rem] w-[28rem] rounded-full lg:block"
+          style={{ background: "radial-gradient(circle, rgba(45,212,191,0.16), rgba(45,212,191,0) 65%)" }}
+        />
+        <h1
+          id="hero-title"
+          className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1] max-w-3xl"
+        >
           Hey I'm Chris
+          <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">
+            Automation Developer
+          </span>
         </h1>
-        <p className="text-3xl sm:text-5xl font-bold tracking-tightish text-accent mt-3 leading-tight">
-          Automation Developer
-        </p>
         <p className="text-base sm:text-lg text-muted mt-3 font-medium">
           Automator by Job, AI by Passion
         </p>
         <p className="text-lg text-muted mt-8 max-w-2xl leading-relaxed">
-          I build automations and put them into production. At a large university I have built{" "}
-          <span className="text-ink font-semibold">10+ UiPath bots</span> that process 12,000+ journal
-          entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves
-          about $50K a year. My focus is reliable production automations for finance operations, from
-          document intake to posting and filing.
+          At a large university, I build UiPath automations and put them into production. My focus is
+          reliable automations for finance operations, from document intake to posting and filing.
         </p>
         <div className="flex flex-wrap gap-4 mt-10">
           <Link to="/projects" className="btn-primary">
@@ -51,9 +62,10 @@ export default function Home() {
             Get in touch
           </Link>
         </div>
+        <StatTiles />
       </section>
 
-      <section>
+      <Reveal as="section">
         <p className="section-kicker">Services</p>
         <h2 className="section-title mb-8">What I do</h2>
         <div className="grid gap-6 md:grid-cols-3">
@@ -64,9 +76,9 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </section>
+      </Reveal>
 
-      <section>
+      <Reveal as="section">
         <p className="section-kicker">Selected work</p>
         <h2 className="section-title mb-8">Showcase</h2>
         <div className="grid gap-6 md:grid-cols-2">
@@ -74,15 +86,9 @@ export default function Home() {
             <ShowcaseCard key={p.title} {...p} />
           ))}
         </div>
-      </section>
+      </Reveal>
 
-      <section>
-        <p className="section-kicker">Tools</p>
-        <h2 className="section-title mb-8">Tech stack</h2>
-        <TechStack />
-      </section>
-
-      <section>
+      <Reveal as="section">
         <div className="flex items-end justify-between gap-4 mb-8">
           <div>
             <p className="section-kicker">Portfolio</p>
@@ -97,17 +103,26 @@ export default function Home() {
             <ProjectCard key={p.title} {...p} />
           ))}
         </div>
-      </section>
+        <div className="mt-6">
+          <MoreBots bots={moreBots} />
+        </div>
+      </Reveal>
 
-      <section className="surface-card px-8 py-12 sm:px-12 sm:py-14 text-center">
-        <h3 className="text-2xl sm:text-3xl font-bold tracking-tightish mb-4">Let's connect</h3>
+      <Reveal as="section">
+        <p className="section-kicker">Tools</p>
+        <h2 className="section-title mb-8">Tech stack</h2>
+        <TechStack />
+      </Reveal>
+
+      <Reveal as="section" className="surface-card px-8 py-12 sm:px-12 sm:py-14 text-center">
+        <h2 className="text-2xl sm:text-3xl font-bold tracking-tightish mb-4">Let's connect</h2>
         <p className="text-muted mb-8 leading-relaxed max-w-2xl mx-auto">
           Questions about one of these projects, or want a walkthrough of how a bot works? I'm always happy to talk automation.
         </p>
         <Link to="/contact" className="btn-primary">
           Get in touch
         </Link>
-      </section>
+      </Reveal>
     </div>
   );
 }

@@ -1,12 +1,14 @@
 import React from "react";
+import ProjectVisual from "./ProjectVisual";
 
-export default function ShowcaseCard({ title, context, bullets = [], buildNote, stack = [], repo, live }) {
+export default function ShowcaseCard({ title, context, bullets = [], buildNote, stack = [], repo, live, visual }) {
   return (
     <article className="flex flex-col h-full bg-surface border border-line rounded-2xl p-6 sm:p-7 shadow-card hover:border-accent/40 hover:shadow-lift transition-all duration-200">
+      <ProjectVisual visual={visual} />
       <p className="text-xs uppercase tracking-[0.16em] text-muted mb-2">{context}</p>
       <h3 className="text-xl font-semibold tracking-tight text-ink mb-4">{title}</h3>
 
-      <ul className="space-y-2.5 text-muted leading-relaxed mb-4">
+      <ul className="space-y-2.5 text-muted leading-relaxed mb-4 list-none p-0">
         {bullets.map((b) => (
           <li key={b} className="flex gap-3">
             <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
@@ -19,7 +21,7 @@ export default function ShowcaseCard({ title, context, bullets = [], buildNote, 
         <p className="text-muted/90 leading-relaxed mb-4">{buildNote}</p>
       )}
 
-      <ul className="flex flex-wrap gap-2 mb-6">
+      <ul className="flex flex-wrap gap-2 mb-6 list-none p-0">
         {stack.map((tool) => (
           <li key={tool} className="text-xs bg-page text-muted border border-line px-2.5 py-1 rounded-full">
             {tool}

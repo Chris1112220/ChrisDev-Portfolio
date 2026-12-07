@@ -1,4 +1,5 @@
 import React from "react";
+import { usePageTitle } from "../hooks";
 
 const contacts = [
   {
@@ -21,6 +22,7 @@ const contacts = [
 ];
 
 export default function Contact() {
+  usePageTitle("Contact | Chris Roberts");
   return (
     <div className="py-2">
       <div className="max-w-xl mx-auto space-y-8">

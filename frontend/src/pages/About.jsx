@@ -1,14 +1,18 @@
 import React from "react";
 import TechStack from "../components/TechStack";
+import { usePageTitle } from "../hooks";
 
 export default function About() {
+  usePageTitle("About | Chris Roberts");
   return (
     <div className="py-2">
       <div className="max-w-3xl mx-auto space-y-10">
         <header className="space-y-3 sm:text-center">
           <p className="section-kicker">About</p>
-          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1]">Hey I'm Chris</h1>
-          <p className="text-3xl sm:text-5xl font-bold tracking-tightish text-accent leading-tight">Automation Developer</p>
+          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1]">
+            Hey I'm Chris
+            <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">Automation Developer</span>
+          </h1>
           <p className="text-base sm:text-lg text-muted font-medium">Automator by Job, AI by Passion</p>
         </header>
 

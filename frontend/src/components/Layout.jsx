@@ -15,7 +15,13 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen bg-page text-ink flex flex-col">
-      <nav className="sticky top-0 z-10 border-b border-line/80 bg-page/85 backdrop-blur-md">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-accent focus:px-4 focus:py-2 focus:font-semibold focus:text-page"
+      >
+        Skip to content
+      </a>
+      <nav aria-label="Main" className="sticky top-0 z-10 border-b border-line/80 bg-page/85 backdrop-blur-md">
         <div className="max-w-6xl mx-auto flex justify-between items-center px-4 sm:px-8 py-4">
           <Link to="/" className="text-lg sm:text-xl font-bold tracking-tightish">
             Chris Roberts
@@ -38,7 +44,7 @@ export default function Layout() {
         </div>
       </nav>
 
-      <main className="flex-grow px-4 sm:px-8 py-12 sm:py-16">
+      <main id="main" className="flex-grow px-4 sm:px-8 py-12 sm:py-16">
         <Outlet />
       </main>
 

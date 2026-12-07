@@ -5,6 +5,13 @@ const showcase = [
   {
     title: "Chok Dee Muay Thai",
     context: "Personal",
+    visual: {
+      type: "image",
+      src: "/images/chok-dee-muay-thai.png",
+      width: 1280,
+      height: 720,
+      alt: "Chok Dee Muay Thai session builder with Training, Fights and History categories, a time budget in minutes, and a Build session button.",
+    },
     bullets: [
       "Builds a timed Muay Thai watch session from a shared YouTube video pool, so page views do not spend API quota.",
       "A daily cron refreshes the pools. Each run uses 9 of the 100 daily YouTube search.list calls (3 phrases each for Training, Fights, and History). Results are cached in Upstash Redis under one key.",
@@ -20,6 +27,11 @@ const showcase = [
   {
     title: "Email Triage Agent",
     context: "Personal",
+    visual: {
+      type: "pipeline",
+      steps: ["Gmail", "Classify with Gemini", "Pick label", "Draft reply", "Human approval"],
+      alt: "Diagram of the Email Triage flow: Gmail, classify with Gemini, pick a label, draft a reply, then human approval.",
+    },
     bullets: [
       "A LangGraph and Gemini agent that reads Gmail, classifies each email into 10 business-inbox categories, can add triage labels, and drafts a reply when one is needed. It never sends email.",
       "An approval gate always stays off. Gmail writes are label-only, no-reply senders are skipped, and an unknown model answer falls back to \"other.\"",
