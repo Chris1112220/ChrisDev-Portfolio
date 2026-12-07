@@ -14,19 +14,21 @@ export default function Layout() {
   }, [pathname]);
 
   return (
-    <div className="min-h-screen bg-gray-900 text-white flex flex-col">
-      <nav className="sticky top-0 z-10 bg-gray-950/90 backdrop-blur border-b border-gray-800">
+    <div className="min-h-screen bg-page text-ink flex flex-col">
+      <nav className="sticky top-0 z-10 border-b border-line/80 bg-page/85 backdrop-blur-md">
         <div className="max-w-6xl mx-auto flex justify-between items-center px-4 sm:px-8 py-4">
-          <Link to="/" className="text-xl font-bold tracking-wide">
+          <Link to="/" className="text-lg sm:text-xl font-bold tracking-tightish">
             Chris Roberts
           </Link>
-          <div className="flex gap-4 sm:gap-6 text-sm sm:text-base">
+          <div className="flex gap-5 sm:gap-8 text-sm sm:text-[15px] font-medium">
             {links.map((l) => (
               <NavLink
                 key={l.to}
                 to={l.to}
                 className={({ isActive }) =>
-                  isActive ? "text-teal-400" : "text-gray-300 hover:text-white"
+                  isActive
+                    ? "text-accent"
+                    : "text-muted hover:text-ink transition-colors"
                 }
               >
                 {l.label}
@@ -36,24 +38,32 @@ export default function Layout() {
         </div>
       </nav>
 
-      <main className="flex-grow px-4 sm:px-8 py-10">
+      <main className="flex-grow px-4 sm:px-8 py-12 sm:py-16">
         <Outlet />
       </main>
 
-      <footer className="border-t border-gray-800 py-6 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} Chris Roberts ·{" "}
-        <a href="https://github.com/Chris1112220" target="_blank" rel="noreferrer" className="hover:text-gray-300">
-          GitHub
-        </a>{" "}
-        ·{" "}
-        <a
-          href="https://www.linkedin.com/in/christopher-roberts-philadelphia/"
-          target="_blank"
-          rel="noreferrer"
-          className="hover:text-gray-300"
-        >
-          LinkedIn
-        </a>
+      <footer className="border-t border-line py-8 text-center text-sm text-muted">
+        <div className="max-w-6xl mx-auto px-4 sm:px-8">
+          © {new Date().getFullYear()} Chris Roberts
+          <span className="mx-2 text-line">|</span>
+          <a
+            href="https://github.com/Chris1112220"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-ink transition-colors"
+          >
+            GitHub
+          </a>
+          <span className="mx-2 text-line">|</span>
+          <a
+            href="https://www.linkedin.com/in/christopher-roberts-philadelphia/"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-ink transition-colors"
+          >
+            LinkedIn
+          </a>
+        </div>
       </footer>
     </div>
   );

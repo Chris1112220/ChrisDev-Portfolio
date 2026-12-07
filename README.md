@@ -1,6 +1,6 @@
 # Chris Roberts: Portfolio
 
-Personal portfolio for Chris Roberts, automation developer. I build RPA bots, AI document workflows and dashboards that take manual work out of accounting.
+Personal portfolio for Chris Roberts, automation developer. I build RPA bots and AI document workflows and put them into production.
 
 **Live site:** https://chris-dev-portfolio-one.vercel.app
 
@@ -26,7 +26,7 @@ Copy an existing entry, fill in the fields, and push. Vercel redeploys automatic
 | `category` | `automation`, `ai` or `web` (drives the filter buttons) |
 | `context` | `Personal`, or the employer or client |
 | `summary` | One or two sentences on what it does and who it helps |
-| `impact` | Optional result in numbers, e.g. `about $50K/year saved` |
+| `impact` | Optional result in numbers, e.g. `about $50K a year saved` |
 | `stack` | List of tools used |
 | `repo` | GitHub link, or `""` if the code is private |
 | `live` | Live demo link, or `""` |

@@ -1,20 +1,18 @@
-// ─────────────────────────────────────────────────────────────
-// PROJECTS — the only file you need to edit to add a project.
+// PROJECTS: the only file you need to edit to add a project.
 //
 // To add one, copy a block below and fill it in:
-//   title     – project name
-//   category  – "automation" | "ai" | "web"   (used for the filter buttons)
-//   context   – "Personal" or a short setting, e.g. "A large university"
-//   summary   – one or two sentences: what it does and who it helps
-//   impact    – optional, the result in numbers (e.g. "about $50K/year saved")
-//   stack     – list of tools
-//   repo      – GitHub link, or "" if the code is private
-//   live      – live demo link, or ""
-//   featured  – true to also show it on the home page
+//   title     - project name
+//   category  - "automation" | "ai" | "web"   (used for the filter buttons)
+//   context   - "Personal" or a short setting, e.g. "A large university"
+//   summary   - one or two sentences: what it does and who it helps
+//   impact    - optional, the result in numbers (e.g. "about $50K a year saved")
+//   stack     - list of tools
+//   repo      - GitHub link, or "" if the code is private
+//   live      - live demo link, or ""
+//   featured  - true to also show it on the home page
 //   showcase  - true to use the richer Showcase section on the home page instead of the featured grid
 //
 // Projects show in the order they appear here.
-// ─────────────────────────────────────────────────────────────
 
 const projects = [
   {
@@ -60,8 +58,8 @@ const projects = [
     category: "automation",
     context: "A large university",
     summary:
-      "Splits combined ACH payment PDFs into individual documents, names them and files them automatically, running unattended in UiPath Orchestrator.",
-    impact: "about $50K/year saved",
+      "Splits combined ACH payment PDFs into individual documents, then names and files them. This bot was built in UiPath and put into production through Orchestrator.",
+    impact: "about $50K a year saved",
     stack: ["UiPath", "Orchestrator", "PDF"],
     repo: "https://github.com/Chris1112220/uipath-ach-pdf-splitter",
     live: "",
@@ -92,18 +90,6 @@ const projects = [
     featured: true,
   },
   {
-    title: "Reclass Journal Entry Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Prepares and posts reclass journal entries in the ERP, so recurring adjustments are not keyed by hand.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
     title: "Gift Processing Bot",
     category: "automation",
     context: "A large university",
@@ -111,18 +97,6 @@ const projects = [
       "Processes gift batches and validates them before they are posted.",
     impact: "",
     stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Reconciliation Refresh Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Signs in to the reconciliation system and refreshes account data so month-end workbooks stay current.",
-    impact: "",
-    stack: ["UiPath", "RPA", "Excel"],
     repo: "",
     live: "",
     featured: false,
@@ -140,42 +114,6 @@ const projects = [
     featured: true,
   },
   {
-    title: "Journal Entry Setup Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Sets up standard journal entries so staff can post recurring work without repeating the setup steps.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Document Management Upload Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Uploads supporting documents into the document management system and files them with the related entries.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Service Department Charges Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Posts service department charges so the monthly billing entries are not entered by hand.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
     title: "Email Outreach Bot",
     category: "automation",
     context: "A large university",
@@ -185,67 +123,6 @@ const projects = [
     stack: ["UiPath", "RPA"],
     repo: "",
     live: "",
-    featured: false,
-  },
-  {
-    title: "Credit Card Statement Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Retrieves, validates, and files monthly credit card statements for reconciliation.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Union Dues Check Request Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Prepares union dues check requests so the recurring payment package is ready to review.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Bank Client Fee Posting Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Posts bank client fees to the general ledger.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Investment and Interest Booking Bot",
-    category: "automation",
-    context: "A large university",
-    summary:
-      "Books investment and interest activity so the recurring entries are posted consistently.",
-    impact: "",
-    stack: ["UiPath", "RPA"],
-    repo: "",
-    live: "",
-    featured: false,
-  },
-  {
-    title: "Personal Blog",
-    category: "web",
-    context: "Personal",
-    summary:
-      "Full-stack blog with user login and post management, built and deployed end to end.",
-    impact: "",
-    stack: ["Flask", "PostgreSQL", "JWT", "Docker"],
-    repo: "",
-    live: "",
-    underConstruction: true,
     featured: false,
   },
   {

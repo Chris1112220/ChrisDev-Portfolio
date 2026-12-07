@@ -1,51 +1,51 @@
 import React from "react";
 
+const contacts = [
+  {
+    label: "Email",
+    href: "mailto:Christopher.Roberts11220@gmail.com",
+    value: "Christopher.Roberts11220@gmail.com",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/christopher-roberts-philadelphia/",
+    value: "linkedin.com/in/christopher-roberts-philadelphia",
+    external: true,
+  },
+  {
+    label: "GitHub",
+    href: "https://github.com/Chris1112220",
+    value: "github.com/Chris1112220",
+    external: true,
+  },
+];
+
 export default function Contact() {
   return (
-    <div className="py-6">
+    <div className="py-2">
       <div className="max-w-xl mx-auto space-y-8">
-        <h1 className="text-4xl font-bold text-center">Let’s Connect 📬</h1>
+        <header className="space-y-4 sm:text-center">
+          <p className="section-kicker">Contact</p>
+          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tightish">Let's connect</h1>
+          <p className="text-lg text-muted leading-relaxed">
+            Whether you want to work together, talk automation, or just say hi, I would love to hear from you.
+          </p>
+        </header>
 
-        <p className="text-lg text-gray-300 text-center">
-          Whether you want to work together, talk automation, or just say hi. I’d love to hear from you.
-        </p>
-
-        <div className="flex flex-col gap-4 text-center text-lg text-gray-300">
-          <div>
-            📧 Email:{" "}
-            <a
-              href="mailto:Christopher.Roberts11220@gmail.com"
-              className="text-blue-400 hover:underline"
-            >
-              Christopher.Roberts11220@gmail.com
-            </a>
-          </div>
-
-          <div>
-            💼 LinkedIn:{" "}
-            <a
-              href="https://www.linkedin.com/in/christopher-roberts-philadelphia/"
-              className="text-blue-400 hover:underline"
-              target="_blank"
-              rel="noreferrer"
-            >
-              linkedin.com/in/christopher-roberts-philadelphia
-            </a>
-          </div>
-
-          <div>
-            💻 GitHub:{" "}
-            <a
-              href="https://github.com/Chris1112220"
-              className="text-blue-400 hover:underline"
-              target="_blank"
-              rel="noreferrer"
-            >
-              github.com/Chris1112220
-            </a>
-          </div>
+        <div className="surface-card divide-y divide-line">
+          {contacts.map((item) => (
+            <div key={item.label} className="px-6 py-5">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted mb-1.5">{item.label}</p>
+              <a
+                href={item.href}
+                className="text-accent hover:text-accent-hover text-[15px] sm:text-base break-words"
+                {...(item.external ? { target: "_blank", rel: "noreferrer" } : {})}
+              >
+                {item.value}
+              </a>
+            </div>
+          ))}
         </div>
-
       </div>
     </div>
   );

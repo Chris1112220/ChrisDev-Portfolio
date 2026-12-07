@@ -2,54 +2,44 @@ import React from "react";
 
 export default function ShowcaseCard({ title, context, bullets = [], buildNote, stack = [], repo, live }) {
   return (
-    <article className="flex flex-col h-full bg-gray-800/60 border border-gray-700/60 rounded-xl p-6">
-      <p className="text-xs uppercase tracking-wider text-gray-400 mb-2">{context}</p>
-      <h3 className="text-xl font-semibold text-white mb-4">{title}</h3>
+    <article className="flex flex-col h-full bg-surface border border-line rounded-2xl p-6 sm:p-7 shadow-card hover:border-accent/40 hover:shadow-lift transition-all duration-200">
+      <p className="text-xs uppercase tracking-[0.16em] text-muted mb-2">{context}</p>
+      <h3 className="text-xl font-semibold tracking-tight text-ink mb-4">{title}</h3>
 
-      <ul className="space-y-2 text-gray-300 leading-relaxed mb-4">
+      <ul className="space-y-2.5 text-muted leading-relaxed mb-4">
         {bullets.map((b) => (
-          <li key={b} className="flex gap-2">
-            <span aria-hidden="true">-</span>
+          <li key={b} className="flex gap-3">
+            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
             <span>{b}</span>
           </li>
         ))}
       </ul>
 
       {buildNote && (
-        <p className="text-gray-400 leading-relaxed mb-4">{buildNote}</p>
+        <p className="text-muted/90 leading-relaxed mb-4">{buildNote}</p>
       )}
 
-      <ul className="flex flex-wrap gap-2 mb-5">
+      <ul className="flex flex-wrap gap-2 mb-6">
         {stack.map((tool) => (
-          <li key={tool} className="text-xs bg-gray-900 text-gray-300 px-2.5 py-1 rounded-full">
+          <li key={tool} className="text-xs bg-page text-muted border border-line px-2.5 py-1 rounded-full">
             {tool}
           </li>
         ))}
       </ul>
 
-      <div className="mt-auto flex flex-wrap gap-4">
+      <div className="mt-auto flex flex-wrap gap-3">
         {live && (
-          <a
-            href={live}
-            target="_blank"
-            rel="noreferrer"
-            className="bg-teal-500 hover:bg-teal-400 text-gray-950 font-semibold px-6 py-3 rounded-lg"
-          >
+          <a href={live} target="_blank" rel="noreferrer" className="btn-primary">
             Live demo
           </a>
         )}
         {repo && (
-          <a
-            href={repo}
-            target="_blank"
-            rel="noreferrer"
-            className="border border-gray-600 hover:border-gray-400 px-6 py-3 rounded-lg"
-          >
+          <a href={repo} target="_blank" rel="noreferrer" className="btn-secondary">
             View code
           </a>
         )}
         {!live && (
-          <p className="self-center text-sm text-gray-500">No public live demo yet.</p>
+          <p className="self-center text-sm text-muted">No public live demo yet.</p>
         )}
       </div>
     </article>

@@ -4,42 +4,41 @@ export default function ProjectCard({ title, context, summary, impact, stack = [
   const isPrivate = !repo && !live && !underConstruction;
 
   return (
-    <article className="flex flex-col h-full bg-gray-800/60 border border-gray-700/60 rounded-xl p-6 hover:border-teal-500/50 transition-colors">
-      <p className="text-xs uppercase tracking-wider text-gray-400 mb-2">{context}</p>
-      <h3 className="text-xl font-semibold text-white mb-3">{title}</h3>
-      <p className="text-gray-300 leading-relaxed mb-4">{summary}</p>
+    <article className="flex flex-col h-full bg-surface border border-line rounded-2xl p-6 sm:p-7 shadow-card hover:border-accent/40 hover:shadow-lift transition-all duration-200">
+      <p className="text-xs uppercase tracking-[0.16em] text-muted mb-2">{context}</p>
+      <h3 className="text-xl font-semibold tracking-tight text-ink mb-3">{title}</h3>
+      <p className="text-muted leading-relaxed mb-4">{summary}</p>
 
       {impact && (
-        <p className="text-teal-300 font-medium mb-4">{impact}</p>
+        <p className="text-sm font-medium text-accent mb-4">{impact}</p>
       )}
 
-      <ul className="flex flex-wrap gap-2 mb-5">
+      <ul className="flex flex-wrap gap-2 mb-6">
         {stack.map((tool) => (
-          <li key={tool} className="text-xs bg-gray-900 text-gray-300 px-2.5 py-1 rounded-full">
+          <li key={tool} className="text-xs bg-page text-muted border border-line px-2.5 py-1 rounded-full">
             {tool}
           </li>
         ))}
       </ul>
 
-      <div className="mt-auto flex gap-5 text-sm">
+      <div className="mt-auto flex flex-wrap gap-5 text-sm font-medium">
         {repo && (
-          <a href={repo} target="_blank" rel="noreferrer" className="text-blue-400 hover:underline">
+          <a href={repo} target="_blank" rel="noreferrer" className="text-accent hover:text-accent-hover">
             View code
           </a>
         )}
         {live && (
-          <a href={live} target="_blank" rel="noreferrer" className="text-teal-400 hover:underline">
+          <a href={live} target="_blank" rel="noreferrer" className="text-accent hover:text-accent-hover">
             Live demo
           </a>
         )}
         {underConstruction && (
-          <span className="inline-flex items-center gap-2 text-xs font-medium uppercase tracking-wider text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-full cursor-default select-none">
-            <span aria-hidden="true">🚧</span>
+          <span className="inline-flex items-center text-xs font-medium uppercase tracking-wider text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3 py-1 rounded-full">
             Under construction
           </span>
         )}
         {isPrivate && (
-          <span className="text-gray-500">Code is private · built on the job</span>
+          <span className="text-sm text-muted/80">Code is private. Built on the job.</span>
         )}
       </div>
     </article>
