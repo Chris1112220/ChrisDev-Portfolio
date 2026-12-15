@@ -30,7 +30,7 @@ const projects = [
     summary:
       "A LangGraph and Gemini agent that reads Gmail, classifies each email into 10 business-inbox categories, can add triage labels, and drafts a reply when one is needed. It never sends email. Classify is traced in LangSmith. A model fallback chain tries three Gemini models, then keyword rules. I directed the AI agents and reviewed their output; AI agents wrote much of the code.",
     impact: "14/15 (93%) on a 15-email eval set; 19 pytest tests in GitHub Actions on every push",
-    stack: ["LangGraph", "Google Gemini", "Gmail API", "LangSmith", "FastAPI", "pytest", "GitHub Actions"],
+    stack: ["Python", "LangGraph", "Google Gemini", "Structured JSON output", "Gmail API", "LangSmith", "FastAPI", "Docker", "pytest", "GitHub Actions"],
     repo: "https://github.com/Chris1112220/email-triage-agent",
     live: "",
     featured: true,
@@ -126,7 +126,7 @@ const projects = [
     summary:
       "A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath. It suggests who to contact about an unidentified cash item and reads the coding from support files. Emails are drafts only, and a person approves every AI-filled row before anything posts.",
     impact: "",
-    stack: ["UiPath", "Microsoft 365 Copilot agent", "SharePoint", "Outlook", "Excel"],
+    stack: ["UiPath", "Microsoft 365 Copilot agent", "RAG", "SharePoint", "Human-in-the-loop approval", "Outlook", "Excel"],
     repo: "",
     live: "",
     featured: true,

@@ -171,7 +171,7 @@ export default function UnidentifiedCashCaseStudy() {
           <p className="section-kicker">Tech</p>
           <h2 className="sr-only">Tech</h2>
           <ul className="flex flex-wrap gap-2 list-none p-0 mb-5">
-            {["UiPath", "Microsoft 365 Copilot agent", "SharePoint", "Outlook", "Excel"].map((t) => (
+            {["UiPath", "Microsoft 365 Copilot agent", "RAG", "SharePoint", "Human-in-the-loop approval", "Outlook", "Excel"].map((t) => (
               <li key={t} className="bg-page border border-line px-3 py-1 rounded-full text-sm text-ink/90">{t}</li>
             ))}
           </ul>
