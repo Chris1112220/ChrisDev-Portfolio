@@ -3,6 +3,30 @@
 
 const showcase = [
   {
+    title: "Unidentified Cash Agent",
+    context: "A large university",
+    visual: {
+      type: "image",
+      src: "/images/unidentified-cash-flow.png",
+      width: 1600,
+      height: 720,
+      alt: "Flow diagram: a transaction, SharePoint folders, a Copilot agent with RAG over SharePoint knowledge, an outreach and coding check, a human approval gate, then UiPath posts the journal entry.",
+    },
+    bullets: [
+      "A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath bots, that researches unidentified cash items before a journal entry is posted.",
+      "One agent reads the saved outreach emails and suggests who to contact next. A second reads the support files and returns the coding only when it is written there, with the file and quote.",
+      "UiPath asks the agent, checks the answer format, fills only empty worksheet cells and saves Outlook drafts. It never sends an email.",
+      "A person approves every AI-filled row before the daily bot posts the journal entry.",
+    ],
+    buildNote:
+      "Real data stays private. Every image in the case study uses made-up data.",
+    stack: ["UiPath", "Microsoft 365 Copilot agent", "RAG", "SharePoint", "Human-in-the-loop approval", "Outlook", "Excel"],
+    repo: "",
+    live: "",
+    caseStudy: "/projects/unidentified-cash-agent",
+    wide: true,
+  },
+  {
     title: "ACH PDF Splitter Bot",
     context: "A large university",
     visual: {
@@ -41,7 +65,7 @@ const showcase = [
     ],
     buildNote:
       "I directed the AI agents and reviewed their output. AI agents wrote much of the code.",
-    stack: ["LangGraph", "Google Gemini", "Gmail API", "LangSmith", "FastAPI", "pytest", "GitHub Actions"],
+    stack: ["Python", "LangGraph", "Google Gemini", "Structured JSON output", "Gmail API", "LangSmith", "FastAPI", "Docker", "pytest", "GitHub Actions"],
     repo: "https://github.com/Chris1112220/email-triage-agent",
     live: "",
     liveNote: "The API is deployed on Google Cloud Run. A daily scheduled run processes my own inbox. No public live demo.",

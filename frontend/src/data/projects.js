@@ -19,6 +19,27 @@
 
 const projects = [
   {
+    title: "Unidentified Cash Agent",
+    caseStudy: "/projects/unidentified-cash-agent",
+    visual: {
+      type: "image",
+      src: "/images/unidentified-cash-flow.png",
+      width: 1600,
+      height: 720,
+      alt: "Flow diagram: a transaction, SharePoint folders, a Copilot agent with RAG over SharePoint knowledge, an outreach and coding check, a human approval gate, then UiPath posts the journal entry.",
+    },
+    category: "automation",
+    context: "A large university",
+    summary:
+      "A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath. It suggests who to contact about an unidentified cash item and reads the coding from support files. Emails are drafts only, and a person approves every AI-filled row before anything posts.",
+    impact: "",
+    stack: ["UiPath", "Microsoft 365 Copilot agent", "RAG", "SharePoint", "Human-in-the-loop approval", "Outlook", "Excel"],
+    repo: "",
+    live: "",
+    featured: true,
+    showcase: true,
+  },
+  {
     title: "Email Triage Agent",
     visual: {
       type: "pipeline",
@@ -110,26 +131,6 @@ const projects = [
     live: "",
     featured: true,
     showcase: true,
-  },
-  {
-    title: "Unidentified Cash Agent",
-    caseStudy: "/projects/unidentified-cash-agent",
-    visual: {
-      type: "image",
-      src: "/images/unidentified-cash-flow.png",
-      width: 1600,
-      height: 720,
-      alt: "Flow diagram: a transaction, SharePoint folders, a Copilot agent with RAG over SharePoint knowledge, an outreach and coding check, a human approval gate, then UiPath posts the journal entry.",
-    },
-    category: "automation",
-    context: "A large university",
-    summary:
-      "A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath. It suggests who to contact about an unidentified cash item and reads the coding from support files. Emails are drafts only, and a person approves every AI-filled row before anything posts.",
-    impact: "",
-    stack: ["UiPath", "Microsoft 365 Copilot agent", "RAG", "SharePoint", "Human-in-the-loop approval", "Outlook", "Excel"],
-    repo: "",
-    live: "",
-    featured: true,
   },
   {
     title: "Journal Entry Upload Bot",
