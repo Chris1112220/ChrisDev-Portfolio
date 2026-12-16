@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import FlowDiagram from "../components/FlowDiagram";
 import Reveal from "../components/Reveal";
 import { usePageTitle } from "../hooks";
+import ZoomableImage from "../components/ZoomableImage";
 
 const problemSteps = [
   "Read the emails already sent about the item and see who answered.",
@@ -64,6 +65,12 @@ export default function UnidentifiedCashCaseStudy() {
         <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tightish leading-[1.1]">
           Unidentified Cash Agent
         </h1>
+        <p className="mt-4">
+          <span className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-3 py-1 text-sm font-medium text-accent">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+            In production at a large university
+          </span>
+        </p>
         <p className="text-lg text-muted mt-5 max-w-2xl leading-relaxed">
           A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath bots at a large
           university. It helps research unidentified cash items before a journal entry is posted, and a person approves
@@ -75,6 +82,10 @@ export default function UnidentifiedCashCaseStudy() {
         <p className="section-kicker">Problem</p>
         <h2 id="problem" className="section-title mb-5">Every unidentified item is a research project</h2>
         <div className="space-y-4 text-muted text-[17px] leading-relaxed max-w-3xl">
+          <p>
+            A large university had about $1.5 million in unidentified transactions. That was about 500 transactions with
+            only a couple of pieces of support, like dollar amounts, and no clear idea of who to contact.
+          </p>
           <p>
             Unidentified cash items are deposits that nobody has claimed yet. Each one has a folder of saved outreach
             emails and a folder of support documents. Before one can be posted, someone has to dig through both.
@@ -104,7 +115,7 @@ export default function UnidentifiedCashCaseStudy() {
         <p className="section-kicker">How it works</p>
         <h2 id="how" className="section-title mb-6">From a worksheet row to an approved posting</h2>
         <figure className="surface-card overflow-hidden p-3 sm:p-5 mb-8">
-          <img
+          <ZoomableImage
             src="/images/unidentified-cash-flow.png"
             alt="Flow diagram in six boxes: a transaction, the SharePoint folders, the Copilot agent with RAG over SharePoint knowledge, the outreach and coding check, the human approval gate, and UiPath posting the journal entry. Drawn arrows join the boxes in that order."
             width="1600"
@@ -124,7 +135,7 @@ export default function UnidentifiedCashCaseStudy() {
           screenshots.
         </p>
         <figure className="surface-card overflow-hidden p-3 sm:p-5">
-          <img
+          <ZoomableImage
             src="/images/unidentified-cash-workbook.png"
             alt="Mock worksheet labeled sample data. Four fictional rows show Suggested Contact, Already Contacted, coding, Filled By, AI Approved and Approved By columns. One AI-filled row is Waiting for Approval and one approved row is Ready for Processing."
             width="1600"
@@ -134,7 +145,7 @@ export default function UnidentifiedCashCaseStudy() {
           />
         </figure>
         <figure className="surface-card overflow-hidden p-3 sm:p-5 mt-5">
-          <img
+          <ZoomableImage
             src="/images/unidentified-cash-agent-answer.png"
             alt="Mock Copilot agent answer labeled sample data. It lists who to reach out to again, who not to contact again, who claimed it and suggested new contacts, then a FOR THE WORKBOOK block with three filled lines: Suggested Contact, Already Contacted and Contact Why. All names are fictional."
             width="1200"
@@ -156,15 +167,18 @@ export default function UnidentifiedCashCaseStudy() {
       <Reveal as="section" aria-labelledby="result" className="grid gap-6 md:grid-cols-2">
         <div className="surface-card p-7">
           <p className="section-kicker">Result</p>
-          <h2 id="result" className="text-2xl sm:text-3xl font-extrabold tracking-tightish text-ink">
-            Research done for the team, with a person still in charge
+          <p className="text-3xl sm:text-4xl font-extrabold tracking-tightish text-ink">$1.5M to $1M</p>
+          <p className="mt-1 text-sm font-medium text-accent">Unidentified cash, within six months</p>
+          <h2 id="result" className="mt-5 text-2xl sm:text-3xl font-extrabold tracking-tightish text-ink">
+            A $500K drop in unidentified cash in six months
           </h2>
           <p className="mt-3 text-sm text-muted leading-relaxed">
-            The bots now run against the live worksheet. They read the files, suggest who to contact next, fill the
-            empty cells and draft the emails. A person still reviews every AI-filled row and sends every email.
+            The agent centralized the research, made outreach easier, and pointed staff to better contacts to reach out
+            to. Within six months, unidentified cash dropped from about $1.5 million to about $1 million, a $500K drop.
           </p>
           <p className="mt-3 text-sm text-muted leading-relaxed">
-            I have not measured time saved yet, so this page shows no figures.
+            The bots run in production against the live worksheet. They read the files, suggest who to contact next,
+            fill the empty cells and draft the emails. A person still reviews every AI-filled row and sends every email.
           </p>
         </div>
         <div className="surface-card p-7">

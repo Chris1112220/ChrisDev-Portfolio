@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import FlowDiagram from "../components/FlowDiagram";
 import Reveal from "../components/Reveal";
 import { usePageTitle } from "../hooks";
+import ZoomableImage from "../components/ZoomableImage";
 
 const steps = [
   { title: "Email arrives", text: "A few large bank ACH PDFs arrive by email each day." },
@@ -71,7 +72,7 @@ export default function AchCaseStudy() {
           The names, amounts and page counts below are fictional placeholders. This is not a real report.
         </p>
         <figure className="surface-card overflow-hidden p-3 sm:p-5">
-          <img
+          <ZoomableImage
             src="/images/ach-split-mock.svg"
             alt="Mock diagram: a combined daily ACH file with Vendor A, Vendor B and Vendor C becomes three single-transaction PDFs named 001_VendorA_$X,XXX.XX.pdf, 002_VendorB_$Y,YYY.YY.pdf and 003_VendorC_$Z,ZZZ.ZZ.pdf."
             width="960"
@@ -80,7 +81,7 @@ export default function AchCaseStudy() {
           />
         </figure>
         <figure className="surface-card overflow-hidden p-3 sm:p-5 mt-5">
-          <img
+          <ZoomableImage
             src="/images/ach-folder-mock.svg"
             alt="Mock folder listing of filed PDFs: 001_VendorA_$X,XXX.XX.pdf, 002_VendorB_$Y,YYY.YY.pdf and 003_VendorC_$Z,ZZZ.ZZ.pdf."
             width="960"

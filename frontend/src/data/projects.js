@@ -31,8 +31,8 @@ const projects = [
     category: "automation",
     context: "A large university",
     summary:
-      "A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath. It suggests who to contact about an unidentified cash item and reads the coding from support files. Emails are drafts only, and a person approves every AI-filled row before anything posts.",
-    impact: "",
+      "A Microsoft 365 Copilot agent in production, with RAG over SharePoint knowledge sources, driven by UiPath. It suggests who to contact about an unidentified cash item and reads the coding from support files. Emails are drafts only, and a person approves every AI-filled row before anything posts.",
+    impact: "$1.5M to $1M in unidentified cash within six months",
     stack: ["UiPath", "Microsoft 365 Copilot agent", "RAG", "SharePoint", "Human-in-the-loop approval", "Outlook", "Excel"],
     repo: "",
     live: "",

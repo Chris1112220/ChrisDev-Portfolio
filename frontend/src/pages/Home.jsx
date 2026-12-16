@@ -42,17 +42,18 @@ export default function Home() {
           id="hero-title"
           className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1] max-w-3xl"
         >
-          Hey I'm Chris
+          Chris Roberts
           <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">
             RPA & AI Automation Developer
           </span>
         </h1>
         <p className="text-base sm:text-lg text-muted mt-3 font-medium">
-          Automator by Job, AI by Passion
+          Automator by Job, AI by Passion, Muay Thai by Necessity
         </p>
         <p className="text-lg text-muted mt-8 max-w-2xl leading-relaxed">
-          At a large university, I build UiPath automations and put them into production. My focus is
-          reliable automations for finance operations, from document intake to posting and filing.
+          I started the automation program at a large university and built it from the ground up.
+          Today I build UiPath bots and a Microsoft 365 Copilot agent and put them into production
+          for finance operations.
         </p>
         <div className="flex flex-wrap gap-4 mt-10">
           <Link to="/projects" className="btn-primary">
@@ -115,9 +116,9 @@ export default function Home() {
       </Reveal>
 
       <Reveal as="section" className="surface-card px-8 py-12 sm:px-12 sm:py-14 text-center">
-        <h2 className="text-2xl sm:text-3xl font-bold tracking-tightish mb-4">Let's connect</h2>
+        <h2 className="text-2xl sm:text-3xl font-bold tracking-tightish mb-4">Let's talk automation</h2>
         <p className="text-muted mb-8 leading-relaxed max-w-2xl mx-auto">
-          Questions about one of these projects, or want a walkthrough of how a bot works? I'm always happy to talk automation.
+          I'm open to RPA, AI automation, and AI engineering roles, remote or hybrid. Questions about a project, or want a walkthrough of how a bot works? Send me a message.
         </p>
         <Link to="/contact" className="btn-primary">
           Get in touch

@@ -28,9 +28,9 @@ export default function Contact() {
       <div className="max-w-xl mx-auto space-y-8">
         <header className="space-y-4 sm:text-center">
           <p className="section-kicker">Contact</p>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tightish">Let's connect</h1>
+          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tightish">Let's talk automation</h1>
           <p className="text-lg text-muted leading-relaxed">
-            Whether you want to work together, talk automation, or just say hi, I would love to hear from you.
+            I'm open to RPA, AI automation, and AI engineering roles, remote or hybrid, and I'm always happy to talk about how a bot or AI agent gets built and put into production.
           </p>
         </header>
 

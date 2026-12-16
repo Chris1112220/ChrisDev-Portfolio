@@ -13,10 +13,11 @@ const showcase = [
       alt: "Flow diagram: a transaction, SharePoint folders, a Copilot agent with RAG over SharePoint knowledge, an outreach and coding check, a human approval gate, then UiPath posts the journal entry.",
     },
     bullets: [
-      "A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath bots, that researches unidentified cash items before a journal entry is posted.",
+      "A Microsoft 365 Copilot agent in production, with RAG over SharePoint knowledge sources, driven by UiPath bots, that researches unidentified cash items before a journal entry is posted.",
       "One agent reads the saved outreach emails and suggests who to contact next. A second reads the support files and returns the coding only when it is written there, with the file and quote.",
       "UiPath asks the agent, checks the answer format, fills only empty worksheet cells and saves Outlook drafts. It never sends an email.",
       "A person approves every AI-filled row before the daily bot posts the journal entry.",
+      "Result: within six months, unidentified cash at a large university dropped from about $1.5 million to about $1 million.",
     ],
     buildNote:
       "Real data stays private. Every image in the case study uses made-up data.",

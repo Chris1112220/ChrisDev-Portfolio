@@ -10,7 +10,20 @@ export default function Projects() {
   const [active, setActive] = useState("all");
   const matches = active === "all" ? projects : projects.filter((p) => p.category === active);
   const cards = matches.filter((p) => !p.compact);
+  // Automation work (finance automation and AI workflows) comes before personal web projects.
+  const automationCards = cards.filter((p) => p.category !== "web");
+  const webCards = cards.filter((p) => p.category === "web");
   const moreBots = matches.filter((p) => p.compact);
+
+  const grid = (list) => (
+    <div className="grid gap-6 md:grid-cols-2">
+      {list.map((p) => (
+        <Reveal key={p.title} className="h-full">
+          <ProjectCard {...p} />
+        </Reveal>
+      ))}
+    </div>
+  );
 
   return (
     <div className="max-w-6xl mx-auto">
@@ -38,18 +51,24 @@ export default function Projects() {
       </div>
 
       <h2 className="sr-only">Project list</h2>
-      <div className="grid gap-6 md:grid-cols-2">
-        {cards.map((p) => (
-          <Reveal key={p.title} className="h-full">
-            <ProjectCard {...p} />
-          </Reveal>
-        ))}
-      </div>
+      {automationCards.length > 0 && grid(automationCards)}
 
       {moreBots.length > 0 && (
-        <Reveal className="mt-6">
+        <Reveal className={automationCards.length > 0 ? "mt-6" : ""}>
           <MoreBots bots={moreBots} />
         </Reveal>
+      )}
+
+      {webCards.length > 0 && (
+        <div className={automationCards.length > 0 || moreBots.length > 0 ? "mt-16" : ""}>
+          {automationCards.length > 0 && (
+            <div className="mb-8">
+              <p className="section-kicker">Personal</p>
+              <h2 className="section-title">Web projects</h2>
+            </div>
+          )}
+          {grid(webCards)}
+        </div>
       )}
     </div>
   );

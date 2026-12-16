@@ -1,11 +1,11 @@
 const skills = [
   {
     label: "Automation",
-    items: ["UiPath Studio", "REFramework", "UiPath Orchestrator", "Power Automate", "Power Query", "n8n"],
+    items: ["UiPath Studio", "REFramework", "UiPath Orchestrator", "Power Automate", "Power Query", "n8n", "OCR / PDF extraction"],
   },
   {
     label: "AI and agents",
-    items: ["LangGraph", "Google Gemini", "LangSmith", "Gmail API", "FastAPI"],
+    items: ["Microsoft 365 Copilot agents", "RAG (Copilot knowledge sources over SharePoint)", "LangGraph", "Google Gemini", "Structured JSON outputs", "Human-in-the-loop review", "LangSmith", "Gmail API", "FastAPI"],
   },
   {
     label: "Web",

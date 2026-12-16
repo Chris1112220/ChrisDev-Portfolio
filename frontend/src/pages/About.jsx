@@ -14,21 +14,24 @@ export default function About() {
           </div>
           <p className="section-kicker">About</p>
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tightish leading-[1.1]">
-            Hey I'm Chris
+            Chris Roberts
             <span className="block text-3xl sm:text-5xl font-bold text-accent mt-3 leading-tight">RPA & AI Automation Developer</span>
           </h1>
-          <p className="text-base sm:text-lg text-muted font-medium">Automator by Job, AI by Passion</p>
+          <p className="text-base sm:text-lg text-muted font-medium">Automator by Job, AI by Passion, Muay Thai by Necessity</p>
         </header>
 
         <div className="space-y-5 text-[17px] text-muted leading-relaxed">
           <p>
-            I'm an automation developer. I build finance automations and put them into production at a large university. My 10+ UiPath bots handle 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year.
+            I'm an automation developer in Philly. I build AI and finance automations and put them into production at a large university, where I started the automation program. My bots save about $100K a year doing things like processing 12,000+ journal entries, splitting ACH files, researching unidentified cash, and a lot more.
           </p>
           <p>
-            I came up through accounting, with a BBA in Finance from Temple and a graduate certificate in Computer Science. I started building bots on top of my accounting work, and now it's my whole job. On my own time I build AI projects that make my own life better, like an email triage agent for my inbox and a Muay Thai training app.
+            I came up through accounting, with a finance degree (BBA) from Temple and a graduate certificate in computer science. I started building bots on top of my accounting work, and now it's my whole job.
           </p>
           <p>
-            Outside of work, my partner and I are busy taking care of our baby. When I get a free hour, you'll probably find me at Muay Thai.
+            On my own time, I build AI projects that solve real problems, at work and in everyday life, like an email triage agent and the Little Limits app (a warranty tracker for baby gear).
+          </p>
+          <p>
+            Outside of work, my girlfriend and I are busy taking care of our 15-month-old. Before that, I competed in amateur Muay Thai and finished with a 3-2 record. Then my girlfriend talked me into trading the gloves for rackets, so these days I play tennis.
           </p>
         </div>
 
@@ -50,7 +53,7 @@ export default function About() {
         </div>
 
         <p className="sm:text-center text-muted pt-2">
-          If you want to talk automation, or Muay Thai, send me a message.
+          If you want to talk automation, AI, or tennis, send me a message.
         </p>
       </div>
     </div>
