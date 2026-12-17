@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import TechStack from "../components/TechStack";
 import { usePageTitle } from "../hooks";
 import Headshot from "../components/Headshot";
@@ -28,7 +29,7 @@ export default function About() {
             I came up through accounting, with a finance degree (BBA) from Temple and a graduate certificate in computer science. I started building bots on top of my accounting work, and now it's my whole job.
           </p>
           <p>
-            On my own time, I build AI projects that solve real problems, at work and in everyday life, like an email triage agent and the Little Limits app (a warranty tracker for baby gear).
+            On my own time, I build AI projects that solve real problems, at work and in everyday life, like an email triage agent and the <Link to="/projects/little-limits" className="text-accent hover:text-accent-hover underline underline-offset-4">Little Limits app</Link> (an iPhone app that tracks baby gear limits and recalls).
           </p>
           <p>
             Outside of work, my girlfriend and I are busy taking care of our 15-month-old. Before that, I competed in amateur Muay Thai and finished with a 3-2 record. Then my girlfriend talked me into trading the gloves for rackets, so these days I play tennis.

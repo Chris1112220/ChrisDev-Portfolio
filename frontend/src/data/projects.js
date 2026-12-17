@@ -95,6 +95,26 @@ const projects = [
     showcase: true,
   },
   {
+    title: "The Little Limits app",
+    caseStudy: "/projects/little-limits",
+    visual: {
+      type: "image",
+      src: "/images/little-limits-card.webp",
+      width: 1280,
+      height: 720,
+      alt: "Three iPhone screens from the Little Limits app: My Gear with limit status and a recall banner, Home with the babies and to-do list, and For This Age with safety ideas from official sources.",
+    },
+    category: "web",
+    context: "Personal",
+    summary:
+      "An iPhone app, built with my partner, that tracks the weight, height and age limits of baby gear and tells parents when their baby is getting close to a limit. It also flags recalls on the gear they own and shares age-based tips. In development, testing on iPhone.",
+    impact: "",
+    stack: ["React Native", "Expo", "TypeScript", "Supabase", "Row-level security", "Barcode scanning"],
+    repo: "",
+    live: "",
+    featured: false,
+  },
+  {
     title: "AI Invoice Extraction",
     visual: {
       type: "pipeline",
