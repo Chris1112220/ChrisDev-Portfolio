@@ -17,7 +17,7 @@ const skills = [
   },
   {
     label: "Finance systems",
-    items: ["Banner", "BlackLine", "Excel", "Power BI"],
+    items: ["Banner", "BlackLine", "SAP Ariba", "Excel", "Power BI"],
   },
 ];
 

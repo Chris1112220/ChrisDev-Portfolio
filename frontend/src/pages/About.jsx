@@ -23,7 +23,7 @@ export default function About() {
 
         <div className="space-y-5 text-[17px] text-muted leading-relaxed">
           <p>
-            I'm an automation developer in Philly. I build AI and finance automations and put them into production at a large university, where I started the automation program. My bots save about $100K a year doing things like processing 12,000+ journal entries, splitting ACH files, researching unidentified cash, and a lot more.
+            I'm an automation developer in Philly. I build AI and finance automations and put them into production at a large university, where I started the automation program. My bots save about $100K a year doing things like processing journal entries, splitting ACH files, researching unidentified cash, and a lot more.
           </p>
           <p>
             I came up through accounting, with a finance degree (BBA) from Temple and a graduate certificate in computer science. I started building bots on top of my accounting work, and now it's my whole job.
